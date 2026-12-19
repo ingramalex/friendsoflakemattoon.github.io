@@ -1,0 +1,21 @@
+{
+  "schema": {
+    "name": "meeting-findings",
+    "version": 1
+  },
+  "meeting_date": "2026-12-15",
+  "title": "Public Hearing and Regular City Council Meeting 12/15/26",
+  "video_id": "uVekMr5FLLY",
+  "url": "https://www.youtube.com/watch?v=uVekMr5FLLY",
+  "extracted": "2026-12-16T19:01:53+00:00",
+  "extracted_by": "gemini-3.8-flash",
+  "caveat": "Findings from an automated review of an auto-captioned recording. Verify specifics against the video before repeating them.",
+  "findings": {
+    "meeting_summary": "The Mattoon City Council held a public hearing regarding proposed boundary amendments to the Midtown TIF district, followed by a regular council meeting. Business items included discussions and votes on council meeting start times, municipal nuisance regulations, equipment acquisition for wastewater operations, advisory appointments, comprehensive planning, and a waterworks distribution interconnection agreement with Charleston.",
+    "lake_discussed": false,
+    "topics": [],
+    "citizen_concerns": [],
+    "action_items": [],
+    "votes": []
+  }
+}
